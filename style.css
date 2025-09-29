@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.calculator-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    border: 1px solid #ccc;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+/* DIUBAH: Selektor diperbarui dari [type="number"] menjadi [type="text"] */
+input[type="text"] { 
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    outline: none;
+}
+
+input[type="text"]::placeholder {
+    color: #aaa;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.operator-btn {
+    flex-grow: 1;
+    margin: 0 5px;
+    padding: 12px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    background-color: #465f80;
+    transition: background-color 0.2s;
+}
+
+.operator-btn:first-child {
+    margin-left: 0;
+}
+
+.operator-btn:last-child {
+    margin-right: 0;
+}
+
+.operator-btn:hover {
+    background-color: #384e68;
+}
+
+.operator-btn.selected {
+    background-color: #3b74b8; 
+    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #3b74b8;
+}
+
+.result-box {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    min-height: 80px;
+    background-color: #f9f9f9;
+}
+
+.result-box p {
+    margin-top: 0;
+    margin-bottom: 5px;
+    margin-left: 42%;
+    font-weight: 600;
+}
+
+#result-display {
+    font-size: 15px;
+    color: #e04040;
+    text-align: center;
+    font-weight: bold; 
+}
